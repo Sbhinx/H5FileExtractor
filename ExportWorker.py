@@ -54,6 +54,7 @@ def process_frames_chunk(filepath, chunk_fids, selected_h5_paths, image_save_dir
                             if is_success:
                                 im_buf.tofile(img_filename)
                                 has_images = True
+                                row_dict_1d[col_name] = img_filename
 
                     elif shape_len == 2:
                         mat_array = ds[:]
